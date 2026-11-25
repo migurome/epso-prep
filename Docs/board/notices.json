@@ -54,24 +54,6 @@
       "openedOn": null
     },
     {
-      "id": "epso-ad-407-23",
-      "title": "Dutch-language (NL) lawyer-linguists",
-      "url": "https://eu-careers.europa.eu/en/apply-lawyer-linguists-competition-ad7",
-      "reference": "EPSO/AD/407/23",
-      "stage": "open",
-      "year": 2023,
-      "infoUrl": "https://eu-careers.europa.eu/en/job-opportunities/dutch-language-nl-lawyer-linguists",
-      "grade": "AD 7",
-      "locations": [
-        "Luxembourg (Luxembourg)"
-      ],
-      "deadline": "2026-11-25T11:00:00Z",
-      "deadlineText": "25/11/2026 - 12:00",
-      "firstSeen": "2026-10-21",
-      "openedOn": null,
-      "updatedOn": "2026-10-23"
-    },
-    {
       "id": "epso-ad-405-23",
       "title": "Spanish-language (ES) lawyer-linguists",
       "url": "https://eu-careers.europa.eu/en/apply-lawyer-linguists-competition-ad7",
@@ -258,6 +240,94 @@
       "updatedOn": "2026-11-09"
     },
     {
+      "id": "epso-ad-431-26-ro",
+      "title": "Romanian-language (RO) lawyer-linguists",
+      "url": "https://eu-careers.europa.eu/en/job-opportunities/romanian-language-ro-lawyer-linguists",
+      "reference": "EPSO/AD/431/26 – RO",
+      "stage": "in-progress",
+      "year": 2026,
+      "infoUrl": "https://eu-careers.europa.eu/en/job-opportunities/romanian-language-ro-lawyer-linguists",
+      "firstSeen": "2026-11-25",
+      "openedOn": "2026-10-21"
+    },
+    {
+      "id": "epso-ad-431-26-nl",
+      "title": "Dutch-language (NL) lawyer-linguists",
+      "url": "https://eu-careers.europa.eu/en/job-opportunities/dutch-language-nl-lawyer-linguists-0",
+      "reference": "EPSO/AD/431/26 – NL",
+      "stage": "in-progress",
+      "year": 2026,
+      "infoUrl": "https://eu-careers.europa.eu/en/job-opportunities/dutch-language-nl-lawyer-linguists-0",
+      "firstSeen": "2026-11-25",
+      "openedOn": "2026-10-21"
+    },
+    {
+      "id": "epso-ad-431-26-mt",
+      "title": "Maltese-Language (MT) lawyer-linguists",
+      "url": "https://eu-careers.europa.eu/en/job-opportunities/maltese-language-mt-lawyer-linguists",
+      "reference": "EPSO/AD/431/26 – MT",
+      "stage": "in-progress",
+      "year": 2026,
+      "infoUrl": "https://eu-careers.europa.eu/en/job-opportunities/maltese-language-mt-lawyer-linguists",
+      "firstSeen": "2026-11-25",
+      "openedOn": "2026-10-21"
+    },
+    {
+      "id": "epso-ad-431-26-ga",
+      "title": "Irish-Language (GA) lawyer-linguists",
+      "url": "https://eu-careers.europa.eu/en/job-opportunities/irish-language-ga-lawyer-linguists",
+      "reference": "EPSO/AD/431/26 – GA",
+      "stage": "in-progress",
+      "year": 2026,
+      "infoUrl": "https://eu-careers.europa.eu/en/job-opportunities/irish-language-ga-lawyer-linguists",
+      "firstSeen": "2026-11-25",
+      "openedOn": "2026-10-21"
+    },
+    {
+      "id": "epso-ad-431-26-es",
+      "title": "Spanish-language (ES) lawyer-linguists",
+      "url": "https://eu-careers.europa.eu/en/job-opportunities/spanish-language-es-lawyer-linguists-0",
+      "reference": "EPSO/AD/431/26 – ES",
+      "stage": "in-progress",
+      "year": 2026,
+      "infoUrl": "https://eu-careers.europa.eu/en/job-opportunities/spanish-language-es-lawyer-linguists-0",
+      "firstSeen": "2026-11-25",
+      "openedOn": "2026-10-21"
+    },
+    {
+      "id": "epso-ad-431-26-el",
+      "title": "Greek-Language (EL) lawyer-linguists",
+      "url": "https://eu-careers.europa.eu/en/job-opportunities/greek-language-el-lawyer-linguists",
+      "reference": "EPSO/AD/431/26 – EL",
+      "stage": "in-progress",
+      "year": 2026,
+      "infoUrl": "https://eu-careers.europa.eu/en/job-opportunities/greek-language-el-lawyer-linguists",
+      "firstSeen": "2026-11-25",
+      "openedOn": "2026-10-21"
+    },
+    {
+      "id": "epso-ad-431-26-de",
+      "title": "German-Language (DE) lawyer-linguists",
+      "url": "https://eu-careers.europa.eu/en/job-opportunities/german-language-de-lawyer-linguists",
+      "reference": "EPSO/AD/431/26 – DE",
+      "stage": "in-progress",
+      "year": 2026,
+      "infoUrl": "https://eu-careers.europa.eu/en/job-opportunities/german-language-de-lawyer-linguists",
+      "firstSeen": "2026-11-25",
+      "openedOn": "2026-10-21"
+    },
+    {
+      "id": "epso-ad-431-26-bg",
+      "title": "Bulgarian-Language (BG) lawyer-linguists",
+      "url": "https://eu-careers.europa.eu/en/job-opportunities/bulgarian-language-bg-lawyer-linguists",
+      "reference": "EPSO/AD/431/26 – BG",
+      "stage": "in-progress",
+      "year": 2026,
+      "infoUrl": "https://eu-careers.europa.eu/en/job-opportunities/bulgarian-language-bg-lawyer-linguists",
+      "firstSeen": "2026-11-25",
+      "openedOn": "2026-10-21"
+    },
+    {
       "id": "epso-ad-429-26-4",
       "title": "Data science",
       "url": "https://eu-careers.europa.eu/en/job-opportunities/data-science",
@@ -362,6 +432,25 @@
       "infoUrl": "https://eu-careers.europa.eu/en/job-opportunities/artificial-intelligence-ai",
       "openedOn": "2026-09-08",
       "stageChangedOn": "2026-10-13"
+    },
+    {
+      "id": "epso-ad-407-23",
+      "title": "Dutch-language (NL) lawyer-linguists",
+      "url": "https://eu-careers.europa.eu/en/job-opportunities/dutch-language-nl-lawyer-linguists",
+      "reference": "EPSO/AD/407/23",
+      "stage": "closed",
+      "year": 2023,
+      "infoUrl": "https://eu-careers.europa.eu/en/job-opportunities/dutch-language-nl-lawyer-linguists",
+      "grade": "AD 7",
+      "locations": [
+        "Luxembourg (Luxembourg)"
+      ],
+      "deadline": "2026-11-25T11:00:00Z",
+      "deadlineText": "25/11/2026 - 12:00",
+      "firstSeen": "2026-10-21",
+      "openedOn": null,
+      "updatedOn": "2026-10-23",
+      "stageChangedOn": "2026-11-25"
     }
   ]
 }
